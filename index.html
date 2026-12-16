@@ -585,35 +585,35 @@ map.whenReady(function () {
         
         // Intercepta el botón Atrás (incluido el botón Atrás de móviles).
         // No añade ningún botón visible al mapa.
-        (function () {
-            var exitDialog = document.getElementById('exit-dialog');
-            var allowExit = false;
+ //       (function () {
+ //           var exitDialog = document.getElementById('exit-dialog');
+ //           var allowExit = false;
 
             // Crea una entrada de historial para poder mostrar la confirmación
             // antes de abandonar el visor.
-            history.pushState({ visorFonteBaxa: true }, '', location.href);
+ //           history.pushState({ visorFonteBaxa: true }, '', location.href);
 
-            window.addEventListener('popstate', function () {
-                if (allowExit) {
-                    return;
-                }
+ //           window.addEventListener('popstate', function () {
+ //               if (allowExit) {
+ //                   return;
+ //               }
 
                 // El usuario ha intentado salir: mostramos el aviso y
                 // reponemos la entrada para que pueda continuar en el visor.
-                exitDialog.style.display = 'flex';
-                history.pushState({ visorFonteBaxa: true }, '', location.href);
-            });
+ //               exitDialog.style.display = 'flex';
+ //               history.pushState({ visorFonteBaxa: true }, '', location.href);
+ //           });
 
-            document.getElementById('continue-viewer').addEventListener('click', function () {
-                exitDialog.style.display = 'none';
-            });
+ //           document.getElementById('continue-viewer').addEventListener('click', function () {
+ //               exitDialog.style.display = 'none';
+ //           });
 
-            document.getElementById('confirm-exit').addEventListener('click', function () {
-                exitDialog.style.display = 'none';
-                allowExit = true;
-                history.back();
-            });
-        })();
+ //           document.getElementById('confirm-exit').addEventListener('click', function () {
+ //               exitDialog.style.display = 'none';
+ //               allowExit = true;
+ //               history.back();
+ //           });
+//        })();
         </script>
     </body>
 </html>
